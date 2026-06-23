@@ -2,7 +2,7 @@
 
 阻止 [Create: Genshin Impact](https://modrinth.com/dashboard/projects) 在安装机械动力后自动打开原神下载页面。
 
-## 套娃链
+## 链
 
 ```
 create（机械动力）                  — 原版机械动力
@@ -11,12 +11,11 @@ create_genshin_impact              — 检测到机械动力 → 打开原神官
     ↓ 安装本 mod
 fix_create_genshin_hoax            — Mixin 阻止自动下载
     ↓ ???
-下一个整活等你来
 ```
 
 原 mod 做的事：`Util.getPlatform().openUri("https://ys-api.mihoyo.com/event/download_porter/link/ys_cn/official/pc_backup319")`
 
-我们做的事：Mixin 直接 cancel 掉，浏览器不会弹。
+本Mod做的事：Mixin 直接 cancel 掉。
 
 ## 技术原理
 
